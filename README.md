@@ -25,4 +25,4 @@ npx skills add https://github.com/VeraDial/veradial-agent-skill --skill veradial
 - Call screening, voicemail, transcripts, and summaries
 - Outbound AI calling from verified business caller ID
 
-Built in Toronto by [VeraDial Inc.](https://veradial.com/about)
+Built in Toronto by [VeraDial Inc.](https://veradial.com/about) · Founded by [Graham Thomson](https://github.com/gthomson16)
